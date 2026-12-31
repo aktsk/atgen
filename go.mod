@@ -1,6 +1,6 @@
 module github.com/aktsk/atgen
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/gorilla/mux v1.8.1
@@ -8,12 +8,12 @@ require (
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/afero v1.14.0
 	github.com/urfave/cli/v3 v3.3.3
-	golang.org/x/tools v0.33.0
+	golang.org/x/tools v0.47.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
 require (
-	golang.org/x/mod v0.24.0 // indirect
-	golang.org/x/sync v0.14.0 // indirect
-	golang.org/x/text v0.23.0 // indirect
+	golang.org/x/mod v0.37.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
